@@ -8,7 +8,7 @@ I teach new and returning players on Tuesdays at [Planet Bridge](https://planet-
 
 # In Person
 
-[![Avenidas Street view](/images/Avenidas-Street-View.jpg)](https://anc.apm.activecommunities.com/avenidas/activity/search/detail/8574?onlineSiteId=0&from_original_cui=true){:target="_blank"}
+[![Avenidas Street view](/images/Avenidas-Street-View.jpg)](https://anc.apm.activecommunities.com/avenidas/activity/search/detail/8934){:target="_blank"}
 
 [Beginning/Refresher Bridge Instruction](https://anc.apm.activecommunities.com/avenidas/activity/search/detail/9127){:target="_blank"}  
 Location: Avenidas  
