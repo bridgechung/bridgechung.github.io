@@ -10,9 +10,9 @@ I teach new and returning players on Tuesdays at [Planet Bridge](https://planet-
 
 [![Avenidas Street view](/images/Avenidas-Street-View.jpg)](https://anc.apm.activecommunities.com/avenidas/activity/search/detail/8574?onlineSiteId=0&from_original_cui=true){:target="_blank"}
 
-[No Trump Bidding](https://anc.apm.activecommunities.com/avenidas/activity/search/detail/8574?onlineSiteId=0&from_original_cui=true){:target="_blank"}  
+[Beginning/Refresher Bridge Instruction](https://anc.apm.activecommunities.com/avenidas/activity/search/detail/9127){:target="_blank"}  
 Location: Avenidas  
-Dates: Wednesdays, 10AM - 10/07 to 11/11
+Dates: Wednesdays, 10AM - 1/06 to 1/27
 
 ![Chris Chung lecture pic](/images/Chris-at-EZ-bridge.jpeg)
 
